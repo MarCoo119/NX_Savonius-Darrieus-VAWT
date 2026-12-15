@@ -58,5 +58,5 @@ Fixed-rotor (TSR = 0) transient CFD at 5 m/s is complete, showing net starting t
 
 # Model Overview
 
-<img width="1315" height="736" alt="Snapshot of the dashboard" src="https://github.com/MarCoo119/NX_Savonius-Darrieus-VAWT/blob/main/SD_Wind%20Turbine.png">
+<img width="1315" height="736" alt="Snapshot of the dashboard" src="https://github.com/MarCoo119/NX_Savonius-Darrieus-VAWT/blob/main/Hybrid_Model.png">
 
